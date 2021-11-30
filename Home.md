@@ -1,5 +1,5 @@
 # Welcome to the Kadamm wiki!
-Kadamm is a multiplayer game where multiple people participate in the same quizz.
+
 
 
 
